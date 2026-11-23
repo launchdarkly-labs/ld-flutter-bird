@@ -1,0 +1,18 @@
+{
+  "name": "flappy-ld-leaderboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Leaderboard server for the Flappy LD demo (LaunchDarkly server SDK is the only dependency)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@launchdarkly/node-server-sdk": "^9.17.1"
+  },
+  "license": "Apache-2.0"
+}

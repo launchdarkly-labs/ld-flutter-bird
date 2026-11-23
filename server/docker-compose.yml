@@ -1,0 +1,19 @@
+services:
+  leaderboard:
+    build: .
+    image: flappy-leaderboard
+    container_name: bird-leaderboard
+    restart: unless-stopped
+    environment:
+      TRUST_PROXY: "1"                 # only safe because Cloudflare + nginx sit in front; not baked into the image
+    env_file: [leaderboard.env]        # LD_SDK_KEY=sdk-...  (optional; kill switch fails open without it)
+    ports: ["172.17.0.1:8787:8787"]    # docker bridge only; bird-web nginx proxies /api/ here, LAN can't reach it
+    volumes: ["leaderboard-data:/data"]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    pids_limit: 100
+volumes:
+  leaderboard-data:
