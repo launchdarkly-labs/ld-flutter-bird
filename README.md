@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 > **LaunchDarkly Labs**
-> This repository is maintained by **LaunchDarkly Labs**. While we try to keep it up to date, it is **not** officially supported by LaunchDarkly. For officially supported SDKs and tools, visit [launchdarkly.com](https://launchdarkly.com).
+> This repository is maintained by **LaunchDarkly Labs**. While we try to keep it up to date, it is **not** officially supported by LaunchDarkly. For officially supported SDKs and tools, visit [launchdarkly.com](https://launchdarkly.com/?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=growth&utm_content=ld_flutter_bird).
 
 Tap to flap. Everything about the game is driven by LaunchDarkly flags.
 
